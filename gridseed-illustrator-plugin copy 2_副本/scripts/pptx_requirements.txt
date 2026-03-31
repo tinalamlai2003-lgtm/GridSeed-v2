@@ -1,0 +1,4 @@
+# Optional venv for building the bilingual PowerPoint deck:
+#   python3 -m venv .pptx_venv && .pptx_venv/bin/pip install -r scripts/pptx_requirements.txt
+python-pptx>=0.6.21
+Pillow>=10.0.0
